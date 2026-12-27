@@ -1,0 +1,151 @@
+﻿TicketID,CreatedDate,CustomerID,Category,Priority,Status,AgentID,AgentName,ResolutionHours,SLAHours
+TKT0001,2026-11-23,CUST1058,Login Issue,Medium,Resolved,A01,Meera,43,48
+TKT0002,2026-11-17,CUST1090,Order Status,Medium,Resolved,A04,Rahul,46,48
+TKT0003,2026-11-03,CUST1080,Login Issue,Medium,Escalated,A03,Sana,,48
+TKT0004,2026-11-01,CUST1063,Payment,Low,Resolved,A03,Sana,40,48
+TKT0005,2026-11-21,CUST1072,Payment,Low,Pending,A05,Kavya,,48
+TKT0006,2026-10-15,CUST1083,Payment,High,Pending,A03,Sana,,24
+TKT0007,2026-11-18,CUST1004,Payment,Medium,Resolved,A03,Sana,8,48
+TKT0008,2026-11-03,CUST1058,Payment,High,Resolved,A01,Meera,17,24
+TKT0009,2026-11-29,CUST1039,Account Update,High,Resolved,A02,Arjun,46,24
+TKT0010,2026-11-06,CUST1036,Account Update,Low,In Progress,A03,Sana,,48
+TKT0011,2026-10-03,CUST1094,Login Issue,Medium,In Progress,A04,Rahul,,48
+TKT0012,2026-10-06,CUST1044,Payment,Low,Pending,A05,Kavya,,48
+TKT0013,2026-10-08,CUST1004,Account Update,High,Pending,A02,Arjun,,24
+TKT0014,2026-10-17,CUST1081,Login Issue,Low,Resolved,A04,Rahul,35,48
+TKT0015,2026-10-02,CUST1023,Account Update,Medium,Resolved,A01,Meera,10,48
+TKT0016,2026-10-12,CUST1048,Account Update,Medium,Resolved,A01,Meera,8,48
+TKT0017,2026-11-01,CUST1036,Payment,Medium,Resolved,A03,Sana,38,48
+TKT0018,2026-10-22,CUST1059,Account Update,Low,Resolved,A05,Kavya,9,48
+TKT0019,2026-10-05,CUST1082,Account Update,Low,Resolved,A04,Rahul,25,48
+TKT0020,2026-10-22,CUST1016,Payment,Low,Resolved,A01,Meera,44,48
+TKT0021,2026-10-28,CUST1037,Technical,Low,Pending,A02,Arjun,,48
+TKT0022,2026-11-28,CUST1096,Payment,Low,Resolved,A03,Sana,18,48
+TKT0023,2026-10-22,CUST1064,Payment,Low,Resolved,A01,Meera,27,48
+TKT0024,2026-10-02,CUST1083,Payment,Medium,In Progress,A01,Meera,,48
+TKT0025,2026-10-17,CUST1040,Technical,Medium,Resolved,A01,Meera,8,48
+TKT0026,2026-11-25,CUST1051,Account Update,Medium,Resolved,A05,Kavya,25,48
+TKT0027,2026-10-21,CUST1094,Order Status,Medium,In Progress,A01,Meera,,48
+TKT0028,2026-10-01,CUST1003,Technical,Low,Pending,A04,Rahul,,48
+TKT0029,2026-10-11,CUST1029,Account Update,Medium,Pending,A01,Meera,,48
+TKT0030,2026-10-27,CUST1036,Payment,High,In Progress,A05,Kavya,,24
+TKT0031,2026-11-09,CUST1091,Technical,High,In Progress,A05,Kavya,,24
+TKT0032,2026-10-13,CUST1057,Technical,Medium,Resolved,A05,Kavya,13,48
+TKT0033,2026-10-06,CUST1096,Technical,Medium,Resolved,A02,Arjun,47,48
+TKT0034,2026-11-23,CUST1080,Account Update,Low,Resolved,A04,Rahul,27,48
+TKT0035,2026-10-04,CUST1013,Order Status,Medium,Resolved,A02,Arjun,18,48
+TKT0036,2026-11-17,CUST1015,Login Issue,Medium,Resolved,A01,Meera,24,48
+TKT0037,2026-10-30,CUST1029,Technical,Medium,Resolved,A04,Rahul,10,48
+TKT0038,2026-11-13,CUST1056,Technical,Low,Resolved,A03,Sana,46,48
+TKT0039,2026-11-13,CUST1005,Account Update,Low,Pending,A05,Kavya,,48
+TKT0040,2026-11-19,CUST1063,Login Issue,Low,Pending,A01,Meera,,48
+TKT0041,2026-11-19,CUST1076,Technical,High,Pending,A03,Sana,,24
+TKT0042,2026-11-04,CUST1087,Technical,Medium,In Progress,A04,Rahul,,48
+TKT0043,2026-11-13,CUST1070,Login Issue,Low,Resolved,A05,Kavya,30,48
+TKT0044,2026-11-10,CUST1028,Account Update,Low,Resolved,A04,Rahul,3,48
+TKT0045,2026-11-07,CUST1090,Login Issue,Medium,In Progress,A03,Sana,,48
+TKT0046,2026-11-21,CUST1077,Technical,Medium,Resolved,A03,Sana,24,48
+TKT0047,2026-10-16,CUST1046,Payment,Low,In Progress,A01,Meera,,48
+TKT0048,2026-11-26,CUST1007,Payment,High,Resolved,A04,Rahul,4,24
+TKT0049,2026-11-17,CUST1057,Payment,Low,Resolved,A01,Meera,8,48
+TKT0050,2026-11-01,CUST1055,Order Status,Low,Resolved,A02,Arjun,25,48
+TKT0051,2026-11-03,CUST1086,Login Issue,Medium,Resolved,A05,Kavya,46,48
+TKT0052,2026-11-03,CUST1050,Login Issue,High,Resolved,A05,Kavya,30,24
+TKT0053,2026-10-19,CUST1042,Login Issue,Low,Pending,A02,Arjun,,48
+TKT0054,2026-11-05,CUST1016,Technical,High,Resolved,A01,Meera,30,24
+TKT0055,2026-10-30,CUST1086,Account Update,High,Resolved,A01,Meera,37,24
+TKT0056,2026-11-15,CUST1077,Payment,Medium,Pending,A02,Arjun,,48
+TKT0057,2026-11-19,CUST1084,Account Update,Medium,Resolved,A05,Kavya,10,48
+TKT0058,2026-10-13,CUST1019,Login Issue,High,Resolved,A03,Sana,7,24
+TKT0059,2026-10-12,CUST1027,Order Status,Low,Pending,A05,Kavya,,48
+TKT0060,2026-11-06,CUST1003,Account Update,High,Resolved,A01,Meera,12,24
+TKT0061,2026-10-15,CUST1007,Order Status,High,Resolved,A01,Meera,41,24
+TKT0062,2026-10-19,CUST1062,Order Status,Medium,Escalated,A02,Arjun,,48
+TKT0063,2026-10-27,CUST1031,Technical,Low,Resolved,A04,Rahul,40,48
+TKT0064,2026-11-16,CUST1034,Payment,Low,Pending,A04,Rahul,,48
+TKT0065,2026-11-08,CUST1015,Technical,High,In Progress,A05,Kavya,,24
+TKT0066,2026-11-14,CUST1046,Order Status,Low,Escalated,A01,Meera,,48
+TKT0067,2026-11-28,CUST1009,Account Update,Medium,Resolved,A03,Sana,29,48
+TKT0068,2026-10-14,CUST1086,Order Status,Medium,Resolved,A05,Kavya,16,48
+TKT0069,2026-10-29,CUST1032,Account Update,Low,Resolved,A05,Kavya,33,48
+TKT0070,2026-11-03,CUST1021,Account Update,Medium,Resolved,A04,Rahul,9,48
+TKT0071,2026-11-06,CUST1056,Payment,Medium,Resolved,A02,Arjun,24,48
+TKT0072,2026-11-01,CUST1002,Login Issue,Low,In Progress,A02,Arjun,,48
+TKT0073,2026-10-02,CUST1050,Payment,High,Resolved,A04,Rahul,19,24
+TKT0074,2026-11-03,CUST1033,Login Issue,Low,Resolved,A03,Sana,26,48
+TKT0075,2026-10-21,CUST1091,Payment,Medium,Resolved,A05,Kavya,40,48
+TKT0076,2026-10-30,CUST1049,Payment,Low,Pending,A02,Arjun,,48
+TKT0077,2026-11-10,CUST1022,Technical,High,Pending,A01,Meera,,24
+TKT0078,2026-11-20,CUST1052,Login Issue,Low,Resolved,A05,Kavya,1,48
+TKT0079,2026-10-03,CUST1027,Order Status,High,Resolved,A05,Kavya,15,24
+TKT0080,2026-11-09,CUST1013,Payment,Medium,Resolved,A02,Arjun,38,48
+TKT0081,2026-10-05,CUST1062,Account Update,Low,In Progress,A03,Sana,,48
+TKT0082,2026-10-08,CUST1037,Account Update,Low,Resolved,A05,Kavya,16,48
+TKT0083,2026-10-10,CUST1067,Technical,Low,Resolved,A01,Meera,27,48
+TKT0084,2026-11-17,CUST1032,Account Update,Medium,Pending,A05,Kavya,,48
+TKT0085,2026-10-14,CUST1083,Payment,High,Resolved,A04,Rahul,43,24
+TKT0086,2026-10-05,CUST1055,Login Issue,Medium,Pending,A03,Sana,,48
+TKT0087,2026-11-16,CUST1095,Technical,Low,Resolved,A01,Meera,34,48
+TKT0088,2026-11-20,CUST1074,Account Update,High,Resolved,A04,Rahul,39,24
+TKT0089,2026-11-24,CUST1079,Account Update,Low,Resolved,A02,Arjun,25,48
+TKT0090,2026-11-06,CUST1032,Order Status,Low,Resolved,A02,Arjun,17,48
+TKT0091,2026-11-23,CUST1008,Order Status,Medium,Pending,A02,Arjun,,48
+TKT0092,2026-11-05,CUST1044,Technical,Low,Resolved,A05,Kavya,8,48
+TKT0093,2026-10-29,CUST1058,Order Status,Medium,In Progress,A02,Arjun,,48
+TKT0094,2026-10-19,CUST1083,Account Update,Medium,Pending,A01,Meera,,48
+TKT0095,2026-10-19,CUST1048,Payment,High,Escalated,A01,Meera,,24
+TKT0096,2026-11-22,CUST1061,Login Issue,Medium,Resolved,A04,Rahul,3,48
+TKT0097,2026-10-11,CUST1072,Technical,High,In Progress,A05,Kavya,,24
+TKT0098,2026-10-14,CUST1005,Login Issue,Medium,Resolved,A05,Kavya,2,48
+TKT0099,2026-10-15,CUST1002,Payment,Medium,Escalated,A03,Sana,,48
+TKT0100,2026-11-19,CUST1055,Login Issue,Low,Resolved,A01,Meera,45,48
+TKT0101,2026-10-08,CUST1066,Payment,Medium,Resolved,A04,Rahul,32,48
+TKT0102,2026-10-10,CUST1045,Technical,Medium,Resolved,A01,Meera,42,48
+TKT0103,2026-11-04,CUST1070,Login Issue,Medium,Pending,A03,Sana,,48
+TKT0104,2026-11-07,CUST1096,Account Update,Low,Resolved,A03,Sana,17,48
+TKT0105,2026-10-04,CUST1017,Payment,Low,Pending,A03,Sana,,48
+TKT0106,2026-10-20,CUST1096,Login Issue,Medium,Resolved,A01,Meera,7,48
+TKT0107,2026-10-14,CUST1029,Order Status,Medium,Escalated,A02,Arjun,,48
+TKT0108,2026-10-20,CUST1082,Payment,Medium,Resolved,A02,Arjun,47,48
+TKT0109,2026-11-22,CUST1074,Technical,Low,Resolved,A03,Sana,36,48
+TKT0110,2026-10-01,CUST1043,Order Status,Medium,In Progress,A01,Meera,,48
+TKT0111,2026-11-02,CUST1089,Account Update,High,Resolved,A01,Meera,48,24
+TKT0112,2026-10-01,CUST1084,Login Issue,Medium,Resolved,A01,Meera,35,48
+TKT0113,2026-11-20,CUST1068,Account Update,Medium,Resolved,A01,Meera,44,48
+TKT0114,2026-10-08,CUST1024,Technical,Medium,Resolved,A02,Arjun,25,48
+TKT0115,2026-11-08,CUST1076,Account Update,Low,Resolved,A03,Sana,36,48
+TKT0116,2026-10-04,CUST1034,Order Status,Medium,Resolved,A05,Kavya,29,48
+TKT0117,2026-10-09,CUST1032,Technical,Medium,Pending,A02,Arjun,,48
+TKT0118,2026-10-31,CUST1042,Technical,Medium,In Progress,A05,Kavya,,48
+TKT0119,2026-10-23,CUST1098,Technical,Medium,Resolved,A03,Sana,5,48
+TKT0120,2026-10-30,CUST1088,Login Issue,Low,Resolved,A04,Rahul,5,48
+TKT0121,2026-10-22,CUST1043,Payment,Medium,In Progress,A02,Arjun,,48
+TKT0122,2026-11-15,CUST1057,Login Issue,High,Escalated,A05,Kavya,,24
+TKT0123,2026-10-19,CUST1069,Login Issue,Medium,Pending,A01,Meera,,48
+TKT0124,2026-11-21,CUST1088,Technical,Medium,In Progress,A05,Kavya,,48
+TKT0125,2026-10-20,CUST1057,Payment,Medium,In Progress,A02,Arjun,,48
+TKT0126,2026-11-05,CUST1054,Payment,Low,Resolved,A03,Sana,39,48
+TKT0127,2026-10-05,CUST1068,Technical,Medium,Escalated,A04,Rahul,,48
+TKT0128,2026-11-12,CUST1059,Payment,Low,Escalated,A04,Rahul,,48
+TKT0129,2026-11-14,CUST1029,Login Issue,Medium,Escalated,A04,Rahul,,48
+TKT0130,2026-11-02,CUST1035,Account Update,Medium,Resolved,A02,Arjun,46,48
+TKT0131,2026-11-17,CUST1059,Order Status,Medium,Pending,A02,Arjun,,48
+TKT0132,2026-10-07,CUST1048,Order Status,Low,Pending,A04,Rahul,,48
+TKT0133,2026-10-12,CUST1053,Payment,High,Resolved,A04,Rahul,11,24
+TKT0134,2026-10-22,CUST1024,Payment,Medium,Resolved,A05,Kavya,9,48
+TKT0135,2026-11-03,CUST1060,Account Update,Medium,Resolved,A01,Meera,19,48
+TKT0136,2026-11-30,CUST1039,Account Update,Low,Escalated,A05,Kavya,,48
+TKT0137,2026-10-07,CUST1069,Technical,Medium,Resolved,A02,Arjun,33,48
+TKT0138,2026-10-28,CUST1007,Payment,Medium,Escalated,A01,Meera,,48
+TKT0139,2026-10-24,CUST1050,Technical,Medium,Resolved,A02,Arjun,46,48
+TKT0140,2026-10-12,CUST1058,Payment,Low,In Progress,A03,Sana,,48
+TKT0141,2026-10-30,CUST1031,Technical,Low,Resolved,A01,Meera,24,48
+TKT0142,2026-10-14,CUST1012,Technical,Medium,Resolved,A02,Arjun,33,48
+TKT0143,2026-11-08,CUST1054,Account Update,Low,In Progress,A03,Sana,,48
+TKT0144,2026-11-21,CUST1044,Order Status,Low,Resolved,A04,Rahul,21,48
+TKT0145,2026-10-25,CUST1064,Payment,Medium,Resolved,A03,Sana,28,48
+TKT0146,2026-10-21,CUST1099,Order Status,Low,Resolved,A05,Kavya,10,48
+TKT0147,2026-10-27,CUST1020,Technical,Medium,In Progress,A02,Arjun,,48
+TKT0148,2026-10-10,CUST1022,Payment,High,Pending,A05,Kavya,,24
+TKT0149,2026-11-20,CUST1041,Payment,Medium,Resolved,A04,Rahul,21,48
+TKT0150,2026-11-24,CUST1008,Payment,High,Resolved,A01,Meera,48,24
